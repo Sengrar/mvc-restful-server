@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(60, 60, 60);
+    color: bisque;
+}
+
+.form-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: aqua; */
+    height: 100vh;
+}
+
+.form{
+    /* align-content: center; */
+    background-color: rgb(14, 14, 15);
+    height: min-content;
+    padding: 50px;
+}
